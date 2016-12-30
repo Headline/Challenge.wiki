@@ -1,5 +1,3 @@
-#Natives & Forwards
-
 ##Natives
  - bool hl_isInChallenge(int client) 
     - Returns if a player is in their challenge. A player is in their challenge when they are loaded into their arena. Do NOT use before Multi1v1_OnPostArenaRankingsSet is called
